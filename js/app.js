@@ -2740,7 +2740,7 @@ class GymTrackerApp {
     }
 
     async importDefaultWorkoutRoutines() {
-        if (!confirm('Import your workout routines?\n\nThis will add:\n- DAILY Morning Ab Routine\n- Monday Cardio Day\n- Tuesday Upper Body Power\n- Wednesday Arms + Abs\n- Thursday Legs + Core\n- Friday Shoulders 3D Delts\n- Sunday Full Body HIIT\n- SHRED: Fasted Morning Cardio\n- SHRED: HIIT Fat Burner Finisher\n\nExisting routines will NOT be deleted.')) {
+        if (!confirm('Import your workout routines from my-workout-routines.json?\n\nExisting routines will NOT be deleted.')) {
             return;
         }
 
@@ -4745,14 +4745,14 @@ class GymTrackerApp {
 
         this._allFoodRoutines = routines;
 
-        // Reset search and default to SHRED filter
+        // Reset search and show all routines
         const searchEl = document.getElementById('foodRoutineSearch');
         if (searchEl) searchEl.value = '';
         document.querySelectorAll('.routine-filter-chip').forEach(c => c.classList.remove('active'));
-        const shredChip = document.getElementById('chip-shred');
-        if (shredChip) shredChip.classList.add('active');
+        const allChip = document.getElementById('chip-all');
+        if (allChip) allChip.classList.add('active');
 
-        this._renderFoodRoutineList(routines.filter(r => r.name.toUpperCase().includes('SHRED')));
+        this._renderFoodRoutineList(routines);
         document.getElementById('loadFoodRoutineModal').classList.add('active');
     }
 
@@ -4792,8 +4792,6 @@ class GymTrackerApp {
         if (el) el.classList.add('active');
         const search = (document.getElementById('foodRoutineSearch')?.value || '').toLowerCase();
         let filtered = this._allFoodRoutines || [];
-        if (type === 'shred') filtered = filtered.filter(r => r.name.toUpperCase().includes('SHRED'));
-        else if (type === 'carb') filtered = filtered.filter(r => r.name.toUpperCase().includes('CARB'));
         if (search) filtered = filtered.filter(r => r.name.toLowerCase().includes(search));
         this._renderFoodRoutineList(filtered);
     }
@@ -4827,7 +4825,7 @@ class GymTrackerApp {
     }
 
     async importTransformationDiet() {
-        if (!confirm('Import Transformation Diet Plans?\n\nThis will add:\n- PLAN A meals (Morning Workout Days)\n- PLAN B meals (Afternoon Workout Days)\n- PLAN C meals (Monday Badminton)\n\nExisting food routines will NOT be deleted.')) {
+        if (!confirm('Import your diet plan from my-transformation-diet.json?\n\nExisting food routines will NOT be deleted.')) {
             return;
         }
 
@@ -4991,7 +4989,7 @@ class GymTrackerApp {
     }
 
     async importSupplements() {
-        if (!confirm('Import Supplements & Extras?\n\nThis will add:\n- Daily Supplements routine (Fish Oil, Creatine, L-Carnitine)\n- Individual egg items (for customizing breakfast)\n- Fruit variety (Kiwi, Mandarin, Grapes)\n\nExisting food routines will NOT be deleted.')) {
+        if (!confirm('Import supplements & extras from supplements-and-extras.json?\n\nExisting food routines will NOT be deleted.')) {
             return;
         }
 
@@ -5202,7 +5200,7 @@ class GymTrackerApp {
 
     async displayCacheVersion() {
         const cacheDisplay = document.getElementById('cacheVersionDisplay');
-        const LATEST_VERSION = '93'; // Update this when incrementing version
+        const LATEST_VERSION = '94'; // Update this when incrementing version
 
         try {
             const cacheNames = await caches.keys();
@@ -11264,7 +11262,8 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
 
 // Initialize app when DOM is loaded
 let app;
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
+    await runFreshStartIfNeeded();
     app = new GymTrackerApp();
 
     // Request notification permission

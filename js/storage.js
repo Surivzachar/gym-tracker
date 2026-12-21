@@ -1346,3 +1346,24 @@ const Storage = {
         return false;
     }
 };
+
+// One-time fresh start: wipes all old workout/diet data from this device.
+// Keeps settings (theme, API keys, Google Drive connection, fasting settings).
+// Bump FRESH_START_ID to trigger another full wipe in the future.
+const FRESH_START_ID = '2026-12-21';
+function runFreshStartIfNeeded() {
+    const MARKER = 'gym_tracker_fresh_start_id';
+    if (localStorage.getItem(MARKER) === FRESH_START_ID) return Promise.resolve(false);
+
+    const legacyKeys = ['foodLog', 'progressPhotos', 'unlockedAchievements'];
+    Object.keys(localStorage)
+        .filter(k => k.startsWith('gym_tracker_') || legacyKeys.includes(k))
+        .forEach(k => localStorage.removeItem(k));
+    localStorage.setItem(MARKER, FRESH_START_ID);
+    console.log('🧹 Fresh start: cleared old workout & diet data');
+
+    const clearPhotos = (typeof PhotoStorage !== 'undefined')
+        ? PhotoStorage.clearAll().catch(err => console.error('Fresh start: photo clear failed', err))
+        : Promise.resolve();
+    return clearPhotos.then(() => true);
+}
