@@ -1,5 +1,484 @@
 {
   "version": "4.0",
-  "exportDate": "2026-12-21T00:00:00.000Z",
-  "foodRoutines": []
+  "exportDate": "2026-12-22T00:00:00.000Z",
+  "note": "Fat-loss block to 24 Jan 2027. Vegetarian + eggs (max 5/day). 1 breakfast + fruit + 1 lunch + whey + 1 dinner + yogurt bowl. 5g creatine daily.",
+  "dailyTargets": {
+    "calories": 1750,
+    "protein": 150,
+    "carbs": 180,
+    "fats": 50
+  },
+  "foodRoutines": [
+    {
+      "id": 1766361600042,
+      "name": "Breakfast · Boiled Eggs + Vogel's + PB",
+      "meals": [
+        {
+          "id": 1766361600037,
+          "name": "Boiled Whole Eggs (2)",
+          "quantity": 1,
+          "calories": 140,
+          "protein": 12,
+          "carbs": 1,
+          "fats": 10,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600038,
+          "name": "Boiled Egg Whites (3)",
+          "quantity": 1,
+          "calories": 51,
+          "protein": 11,
+          "carbs": 0,
+          "fats": 0,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600039,
+          "name": "Cucumber + Tomato",
+          "quantity": 1,
+          "calories": 20,
+          "protein": 1,
+          "carbs": 4,
+          "fats": 0,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600040,
+          "name": "Vogel's Thin Sliced (2 slices)",
+          "quantity": 1,
+          "calories": 140,
+          "protein": 6,
+          "carbs": 22,
+          "fats": 2,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600041,
+          "name": "Peanut Butter (10g, 100% peanuts)",
+          "quantity": 1,
+          "calories": 60,
+          "protein": 3,
+          "carbs": 2,
+          "fats": 5,
+          "mealType": "breakfast"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600047,
+      "name": "Breakfast · Omelette (2 eggs + 3 whites) + Vogel's + PB",
+      "meals": [
+        {
+          "id": 1766361600043,
+          "name": "Omelette: 2 Whole Eggs + 3 Whites (oil spray)",
+          "quantity": 1,
+          "calories": 191,
+          "protein": 23,
+          "carbs": 1,
+          "fats": 10,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600044,
+          "name": "Onion, Tomato, Capsicum in Omelette",
+          "quantity": 1,
+          "calories": 20,
+          "protein": 1,
+          "carbs": 4,
+          "fats": 0,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600045,
+          "name": "Vogel's Thin Sliced (2 slices)",
+          "quantity": 1,
+          "calories": 140,
+          "protein": 6,
+          "carbs": 22,
+          "fats": 2,
+          "mealType": "breakfast"
+        },
+        {
+          "id": 1766361600046,
+          "name": "Peanut Butter (10g, 100% peanuts)",
+          "quantity": 1,
+          "calories": 60,
+          "protein": 3,
+          "carbs": 2,
+          "fats": 5,
+          "mealType": "breakfast"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600049,
+      "name": "Pre-Gym · Banana",
+      "meals": [
+        {
+          "id": 1766361600048,
+          "name": "Banana (1 medium)",
+          "quantity": 1,
+          "calories": 105,
+          "protein": 1,
+          "carbs": 27,
+          "fats": 0,
+          "mealType": "preworkout"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600051,
+      "name": "Fruit · Apple (non-gym days)",
+      "meals": [
+        {
+          "id": 1766361600050,
+          "name": "Apple (1 medium)",
+          "quantity": 1,
+          "calories": 95,
+          "protein": 0,
+          "carbs": 25,
+          "fats": 0,
+          "mealType": "postworkout"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600053,
+      "name": "Fruit · 2 Mandarins (non-gym days)",
+      "meals": [
+        {
+          "id": 1766361600052,
+          "name": "Mandarins (2)",
+          "quantity": 1,
+          "calories": 90,
+          "protein": 1,
+          "carbs": 22,
+          "fats": 0,
+          "mealType": "postworkout"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600058,
+      "name": "Lunch · Soya Curry + Rice + Salad",
+      "meals": [
+        {
+          "id": 1766361600054,
+          "name": "Soya Chunks (50g dry, boiled & squeezed)",
+          "quantity": 1,
+          "calories": 173,
+          "protein": 26,
+          "carbs": 17,
+          "fats": 0,
+          "mealType": "lunch"
+        },
+        {
+          "id": 1766361600055,
+          "name": "Curry Gravy: onion, tomato, 1 tsp oil",
+          "quantity": 1,
+          "calories": 80,
+          "protein": 1,
+          "carbs": 8,
+          "fats": 5,
+          "mealType": "lunch"
+        },
+        {
+          "id": 1766361600056,
+          "name": "Cooked Rice (100g)",
+          "quantity": 1,
+          "calories": 130,
+          "protein": 3,
+          "carbs": 28,
+          "fats": 0,
+          "mealType": "lunch"
+        },
+        {
+          "id": 1766361600057,
+          "name": "Salad (cucumber, carrot, onion)",
+          "quantity": 1,
+          "calories": 30,
+          "protein": 1,
+          "carbs": 6,
+          "fats": 0,
+          "mealType": "lunch"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600062,
+      "name": "Lunch · Soya Pulao + Salad",
+      "meals": [
+        {
+          "id": 1766361600059,
+          "name": "Soya Chunks (50g dry, boiled & squeezed)",
+          "quantity": 1,
+          "calories": 173,
+          "protein": 26,
+          "carbs": 17,
+          "fats": 0,
+          "mealType": "lunch"
+        },
+        {
+          "id": 1766361600060,
+          "name": "Pulao: 100g cooked rice + veg + 1 tsp oil",
+          "quantity": 1,
+          "calories": 210,
+          "protein": 4,
+          "carbs": 36,
+          "fats": 5,
+          "mealType": "lunch"
+        },
+        {
+          "id": 1766361600061,
+          "name": "Salad (cucumber, carrot, onion)",
+          "quantity": 1,
+          "calories": 30,
+          "protein": 1,
+          "carbs": 6,
+          "fats": 0,
+          "mealType": "lunch"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600064,
+      "name": "Afternoon · Whey (1 scoop)",
+      "meals": [
+        {
+          "id": 1766361600063,
+          "name": "Whey Protein (1 scoop, in water)",
+          "quantity": 1,
+          "calories": 120,
+          "protein": 24,
+          "carbs": 3,
+          "fats": 2,
+          "mealType": "postworkout"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600068,
+      "name": "Dinner · Paneer Tikka/Bhurji + Dal + Sabzi",
+      "meals": [
+        {
+          "id": 1766361600065,
+          "name": "Low-fat Paneer (100g) tikka or bhurji - or 75g regular",
+          "quantity": 1,
+          "calories": 180,
+          "protein": 20,
+          "carbs": 4,
+          "fats": 9,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600066,
+          "name": "Dal (small bowl, ~150g cooked)",
+          "quantity": 1,
+          "calories": 160,
+          "protein": 10,
+          "carbs": 24,
+          "fats": 3,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600067,
+          "name": "Vegetable Sabzi (1 tsp oil)",
+          "quantity": 1,
+          "calories": 90,
+          "protein": 3,
+          "carbs": 10,
+          "fats": 5,
+          "mealType": "dinner"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600073,
+      "name": "Dinner · Soya Keema + Dal + Sabzi",
+      "meals": [
+        {
+          "id": 1766361600069,
+          "name": "Soya Chunks (50g dry, boiled & squeezed)",
+          "quantity": 1,
+          "calories": 173,
+          "protein": 26,
+          "carbs": 17,
+          "fats": 0,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600070,
+          "name": "Keema Masala: onion, tomato, 1 tsp oil",
+          "quantity": 1,
+          "calories": 60,
+          "protein": 1,
+          "carbs": 4,
+          "fats": 5,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600071,
+          "name": "Dal (small bowl, ~150g cooked)",
+          "quantity": 1,
+          "calories": 160,
+          "protein": 10,
+          "carbs": 24,
+          "fats": 3,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600072,
+          "name": "Vegetable Sabzi (1 tsp oil)",
+          "quantity": 1,
+          "calories": 90,
+          "protein": 3,
+          "carbs": 10,
+          "fats": 5,
+          "mealType": "dinner"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600078,
+      "name": "Dinner · Soya Tikka (air-fried) + Dal + Sabzi",
+      "meals": [
+        {
+          "id": 1766361600074,
+          "name": "Soya Chunks (50g dry, boiled & squeezed)",
+          "quantity": 1,
+          "calories": 173,
+          "protein": 26,
+          "carbs": 17,
+          "fats": 0,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600075,
+          "name": "Greek Yogurt Tikka Marinade (30g) + spices",
+          "quantity": 1,
+          "calories": 17,
+          "protein": 3,
+          "carbs": 1,
+          "fats": 0,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600076,
+          "name": "Dal (small bowl, ~150g cooked)",
+          "quantity": 1,
+          "calories": 160,
+          "protein": 10,
+          "carbs": 24,
+          "fats": 3,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600077,
+          "name": "Vegetable Sabzi (1 tsp oil)",
+          "quantity": 1,
+          "calories": 90,
+          "protein": 3,
+          "carbs": 10,
+          "fats": 5,
+          "mealType": "dinner"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600083,
+      "name": "Dinner · Tofu Bhurji + Dal + Sabzi",
+      "meals": [
+        {
+          "id": 1766361600079,
+          "name": "Firm Tofu Bhurji (150g, oil spray)",
+          "quantity": 1,
+          "calories": 216,
+          "protein": 23,
+          "carbs": 4,
+          "fats": 13,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600080,
+          "name": "Onion, Tomato, Spices",
+          "quantity": 1,
+          "calories": 20,
+          "protein": 1,
+          "carbs": 4,
+          "fats": 0,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600081,
+          "name": "Dal (small bowl, ~150g cooked)",
+          "quantity": 1,
+          "calories": 160,
+          "protein": 10,
+          "carbs": 24,
+          "fats": 3,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600082,
+          "name": "Vegetable Sabzi (1 tsp oil)",
+          "quantity": 1,
+          "calories": 90,
+          "protein": 3,
+          "carbs": 10,
+          "fats": 5,
+          "mealType": "dinner"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600087,
+      "name": "Evening · Greek Yogurt Bowl",
+      "meals": [
+        {
+          "id": 1766361600084,
+          "name": "Plain Greek Yogurt (250g, unsweetened)",
+          "quantity": 1,
+          "calories": 145,
+          "protein": 25,
+          "carbs": 10,
+          "fats": 1,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600085,
+          "name": "Mandarin (1) or 1/2 Apple, chopped",
+          "quantity": 1,
+          "calories": 45,
+          "protein": 1,
+          "carbs": 11,
+          "fats": 0,
+          "mealType": "dinner"
+        },
+        {
+          "id": 1766361600086,
+          "name": "Almonds (10)",
+          "quantity": 1,
+          "calories": 70,
+          "protein": 3,
+          "carbs": 2,
+          "fats": 6,
+          "mealType": "dinner"
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
 }

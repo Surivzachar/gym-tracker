@@ -126,7 +126,7 @@
                             <div class="stat-content">
                                 <div class="stat-label">Measurements</div>
                                 <div class="stat-value" id="dashMeasurements">--</div>
-                                <div class="stat-sublabel">Track body</div>
+                                <div class="stat-sublabel" id="dashMeasurementsSub">Track body</div>
                             </div>
                         </div>
                     </div>
@@ -1948,6 +1948,10 @@
                             <input type="number" id="waistInput" class="input" placeholder="e.g., 80" step="0.1">
                         </div>
                         <div class="input-group">
+                            <label class="input-label">Narrowest Waist (cm)</label>
+                            <input type="number" id="narrowWaistInput" class="input" placeholder="e.g., 85" step="0.1">
+                        </div>
+                        <div class="input-group">
                             <label class="input-label">Hips (cm)</label>
                             <input type="number" id="hipsInput" class="input" placeholder="e.g., 95" step="0.1">
                         </div>
@@ -1983,7 +1987,16 @@
                             <label class="input-label">Neck (cm)</label>
                             <input type="number" id="neckInput" class="input" placeholder="e.g., 38" step="0.1">
                         </div>
+                        <div class="input-group">
+                            <label class="input-label">Height (cm)</label>
+                            <input type="number" id="heightInput" class="input" placeholder="e.g., 173" step="0.1">
+                        </div>
                     </div>
+
+                    <p class="helper-text" style="margin-top: 1rem;">
+                        Waist = at the belly button. Waist + Neck + Height give a US Navy body fat estimate:
+                        <strong id="navyBodyFatPreview">--</strong>
+                    </p>
 
                     <div class="modal-actions" style="margin-top: 1.5rem;">
                         <button id="saveMeasurementsBtn" class="btn-primary">Save Measurements</button>

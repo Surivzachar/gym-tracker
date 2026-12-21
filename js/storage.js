@@ -804,6 +804,15 @@ const Storage = {
     },
 
     // Body Measurements Methods
+
+    // US Navy body fat estimate (male formula, all values in cm).
+    // Waist measured at the belly button. Returns % rounded to 0.1, or null.
+    navyBodyFat(waist, neck, height) {
+        if (!waist || !neck || !height || waist <= neck) return null;
+        const bf = 495 / (1.0324 - 0.19077 * Math.log10(waist - neck) + 0.15456 * Math.log10(height)) - 450;
+        return (bf > 2 && bf < 60) ? Math.round(bf * 10) / 10 : null;
+    },
+
     getAllBodyMeasurements() {
         return this.get(this.KEYS.BODY_MEASUREMENTS) || [];
     },
@@ -830,8 +839,11 @@ const Storage = {
             leftCalf: parseFloat(measurements.leftCalf) || null,
             rightCalf: parseFloat(measurements.rightCalf) || null,
             shoulders: parseFloat(measurements.shoulders) || null,
-            neck: parseFloat(measurements.neck) || null
+            neck: parseFloat(measurements.neck) || null,
+            narrowWaist: parseFloat(measurements.narrowWaist) || null,
+            height: parseFloat(measurements.height) || null
         };
+        newEntry.bodyFat = this.navyBodyFat(newEntry.waist, newEntry.neck, newEntry.height);
 
         if (existingIndex !== -1) {
             // Update existing entry for this date

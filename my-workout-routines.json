@@ -1,5 +1,591 @@
 {
   "version": "3.0",
-  "exportDate": "2026-12-21T00:00:00.000Z",
-  "routines": []
+  "exportDate": "2026-12-22T00:00:00.000Z",
+  "note": "Fat-loss block 22 Dec 2026 - 22 Jan 2027. Upper A, Lower A, Upper B, Lower B + 2 Active Days + 1 Rest. Week 1 & Week 5: 2 sets, no finishers. Last gym session 22 Jan.",
+  "routines": [
+    {
+      "id": 1766361600008,
+      "name": "Upper A - Chest & Back (45 min)",
+      "exercises": [
+        {
+          "id": 1766361600001,
+          "name": "Warm-up: easy bike or rower (5 min) + 1-2 light sets of first lift",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 5,
+          "distance": 0,
+          "calories": 35
+        },
+        {
+          "id": 1766361600002,
+          "name": "Dumbbell Chest Press",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 1 - 6-8 reps. Wk1: 22-24kg (3-4 in tank) | Wk2-3: 26-28kg (2 in tank) | Wk4-5: 30kg (1-2 in tank)"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 2 - 6-8 reps, rest 90s"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. 6-8 reps"
+            }
+          ]
+        },
+        {
+          "id": 1766361600003,
+          "name": "Chest-Supported Dumbbell Row",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 1 - reps 8-10, elbows to hips, rest 90s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 2 - reps 8-10, elbows to hips, rest 90s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 8-10, elbows to hips, rest 90s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600004,
+          "name": "Seated Dumbbell Shoulder Press",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 1 - reps 8-10, SUPERSET (A1) with Lat Pulldown"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 2 - reps 8-10, SUPERSET (A1) with Lat Pulldown"
+            }
+          ]
+        },
+        {
+          "id": 1766361600005,
+          "name": "Lat Pulldown",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - reps 10-12, SUPERSET (A2) - then rest 60s"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - reps 10-12, SUPERSET (A2) - then rest 60s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600006,
+          "name": "Dumbbell Lateral Raise",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 15,
+              "weight": 0,
+              "note": "Set 1 - light, no swinging, rest 60s"
+            },
+            {
+              "reps": 15,
+              "weight": 0,
+              "note": "Set 2 - light, no swinging, rest 60s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600007,
+          "name": "Finisher: Incline Treadmill Walk 10% (8 min) - skip Week 1 & 5",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 8,
+          "distance": 0,
+          "calories": 70
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600015,
+      "name": "Lower A - Squat Focus (45 min)",
+      "exercises": [
+        {
+          "id": 1766361600009,
+          "name": "Warm-up: easy bike or rower (5 min) + 1-2 light sets of first lift",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 5,
+          "distance": 0,
+          "calories": 35
+        },
+        {
+          "id": 1766361600010,
+          "name": "Back Squat or Hack Squat",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 1 - reps 6-8, rest 90s. Wk1: weight you could do ~12 times"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 2 - reps 6-8, rest 90s. Wk1: weight you could do ~12 times"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 6-8, rest 90s. Wk1: weight you could do ~12 times"
+            }
+          ]
+        },
+        {
+          "id": 1766361600011,
+          "name": "Romanian Deadlift",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 1 - hips back, flat back, rest 90s"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 2 - hips back, flat back, rest 90s"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. hips back, flat back, rest 90s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600012,
+          "name": "Walking Lunge",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 1 - 10 each leg, rest 60s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 2 - 10 each leg, rest 60s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600013,
+          "name": "Lying Leg Curl",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - SUPERSET (A1) with Hanging Knee Raise"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - SUPERSET (A1) with Hanging Knee Raise"
+            }
+          ]
+        },
+        {
+          "id": 1766361600014,
+          "name": "Hanging Knee Raise",
+          "type": "core",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "note": "Round 1 - SUPERSET (A2) - no swinging, rest 60s"
+            },
+            {
+              "reps": 12,
+              "note": "Round 2 - SUPERSET (A2) - no swinging, rest 60s"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600023,
+      "name": "Upper B - Incline & Pull-ups (45 min)",
+      "exercises": [
+        {
+          "id": 1766361600016,
+          "name": "Warm-up: easy bike or rower (5 min) + 1-2 light sets of first lift",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 5,
+          "distance": 0,
+          "calories": 35
+        },
+        {
+          "id": 1766361600017,
+          "name": "Incline Dumbbell Press",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 1 - reps 8-10, 30 degree bench, rest 90s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 2 - reps 8-10, 30 degree bench, rest 90s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 8-10, 30 degree bench, rest 90s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600018,
+          "name": "Pull-ups (assisted if needed) or Lat Pulldown",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 1 - reps 6-10, full range, rest 90s"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 2 - reps 6-10, full range, rest 90s"
+            },
+            {
+              "reps": 8,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 6-10, full range, rest 90s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600019,
+          "name": "Seated Cable Row",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - reps 10-12, squeeze 1 sec, rest 60s"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - reps 10-12, squeeze 1 sec, rest 60s"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 10-12, squeeze 1 sec, rest 60s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600020,
+          "name": "Dumbbell Biceps Curl",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - SUPERSET (A1) with Triceps Pushdown"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - SUPERSET (A1) with Triceps Pushdown"
+            }
+          ]
+        },
+        {
+          "id": 1766361600021,
+          "name": "Cable Triceps Pushdown",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - SUPERSET (A2) - then rest 60s"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - SUPERSET (A2) - then rest 60s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600022,
+          "name": "Finisher: Bike Sprints 8 x (20s hard / 40s easy) - skip Week 1 & 5",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 8,
+          "distance": 0,
+          "calories": 90
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600030,
+      "name": "Lower B - Hinge & Glutes (45 min)",
+      "exercises": [
+        {
+          "id": 1766361600024,
+          "name": "Warm-up: easy bike or rower (5 min) + 1-2 light sets of first lift",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 5,
+          "distance": 0,
+          "calories": 35
+        },
+        {
+          "id": 1766361600025,
+          "name": "Trap Bar Deadlift",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 5,
+              "weight": 0,
+              "note": "Set 1 - reps 5, stop 2-3 reps short of failure, rest 2 min"
+            },
+            {
+              "reps": 5,
+              "weight": 0,
+              "note": "Set 2 - reps 5, stop 2-3 reps short of failure, rest 2 min"
+            },
+            {
+              "reps": 5,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 5, stop 2-3 reps short of failure, rest 2 min"
+            }
+          ]
+        },
+        {
+          "id": 1766361600026,
+          "name": "Leg Press",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - reps 10-12, rest 90s"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - reps 10-12, rest 90s"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. reps 10-12, rest 90s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600027,
+          "name": "Barbell Hip Thrust",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 1 - pause 1 sec at top, rest 60-90s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 2 - pause 1 sec at top, rest 60-90s"
+            },
+            {
+              "reps": 10,
+              "weight": 0,
+              "note": "Set 3 - Weeks 2-4 only. pause 1 sec at top, rest 60-90s"
+            }
+          ]
+        },
+        {
+          "id": 1766361600028,
+          "name": "Cable Crunch",
+          "type": "strength",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 1 - SUPERSET (A1) with Side Plank"
+            },
+            {
+              "reps": 12,
+              "weight": 0,
+              "note": "Set 2 - SUPERSET (A1) with Side Plank"
+            }
+          ]
+        },
+        {
+          "id": 1766361600029,
+          "name": "Side Plank",
+          "type": "core",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 30,
+              "note": "Round 1 - SUPERSET (A2) - 30 sec each side"
+            },
+            {
+              "reps": 30,
+              "note": "Round 2 - SUPERSET (A2) - 30 sec each side"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 1766361600036,
+      "name": "Active Day - Run/Walk + Home Core",
+      "exercises": [
+        {
+          "id": 1766361600031,
+          "name": "Outdoor Run or Brisk Walk (30 min, conversational) - Wk3+: 6 x (1 min fast / 2 min walk)",
+          "type": "cardio",
+          "videoUrl": null,
+          "duration": 30,
+          "distance": 0,
+          "calories": 250
+        },
+        {
+          "id": 1766361600032,
+          "name": "Dead Bug",
+          "type": "core",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 20,
+              "note": "Round 1 - 10 each side, lower back flat"
+            },
+            {
+              "reps": 20,
+              "note": "Round 2 - 10 each side, lower back flat"
+            },
+            {
+              "reps": 20,
+              "note": "Round 3 - 10 each side, lower back flat"
+            }
+          ]
+        },
+        {
+          "id": 1766361600033,
+          "name": "Plank",
+          "type": "core",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 40,
+              "note": "Round 1 - 40 sec, squeeze glutes"
+            },
+            {
+              "reps": 40,
+              "note": "Round 2 - 40 sec, squeeze glutes"
+            },
+            {
+              "reps": 40,
+              "note": "Round 3 - 40 sec, squeeze glutes"
+            }
+          ]
+        },
+        {
+          "id": 1766361600034,
+          "name": "Reverse Crunch",
+          "type": "core",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 12,
+              "note": "Round 1 - slow, curl hips up"
+            },
+            {
+              "reps": 12,
+              "note": "Round 2 - slow, curl hips up"
+            },
+            {
+              "reps": 12,
+              "note": "Round 3 - slow, curl hips up"
+            }
+          ]
+        },
+        {
+          "id": 1766361600035,
+          "name": "Side Plank",
+          "type": "core",
+          "videoUrl": null,
+          "sets": [
+            {
+              "reps": 50,
+              "note": "Round 1 - 25 sec each side"
+            },
+            {
+              "reps": 50,
+              "note": "Round 2 - 25 sec each side"
+            },
+            {
+              "reps": 50,
+              "note": "Round 3 - 25 sec each side"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
 }

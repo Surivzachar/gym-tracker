@@ -207,6 +207,12 @@ class GymTrackerApp {
                 const response = await fetch('my-diet-plan.json?v=3.0');
                 const data = await response.json();
 
+                // Seed daily nutrition goals from the plan if the user hasn't set any
+                const t = data.dailyTargets;
+                if (t && t.calories && !Storage.get(Storage.KEYS.NUTRITION_GOALS)) {
+                    Storage.setNutritionGoals(t.calories, t.protein, t.carbs, t.fats);
+                }
+
                 if (data.foodRoutines && data.foodRoutines.length > 0) {
                     // Save each routine to localStorage
                     Storage.set(Storage.KEYS.FOOD_ROUTINES, data.foodRoutines);
@@ -6988,8 +6994,19 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
         // Update measurements
         const latestMeasurements = Storage.getLatestBodyMeasurements();
         if (latestMeasurements) {
-            const measuredCount = Object.values(latestMeasurements).filter(v => v !== null && v !== undefined && !isNaN(v)).length - 1; // -1 for date field
-            document.getElementById('dashMeasurements').textContent = measuredCount;
+            const sub = document.getElementById('dashMeasurementsSub');
+            if (latestMeasurements.waist) {
+                // Waist is the key fat-loss marker: show it, with Navy body fat underneath
+                document.getElementById('dashMeasurements').textContent = `${latestMeasurements.waist} cm`;
+                if (sub) sub.textContent = latestMeasurements.bodyFat
+                    ? `Waist · BF ~${latestMeasurements.bodyFat}%`
+                    : 'Waist';
+            } else {
+                const measuredCount = Object.entries(latestMeasurements)
+                    .filter(([k, v]) => !['date', 'height', 'bodyFat'].includes(k) && v !== null && v !== undefined && !isNaN(v)).length;
+                document.getElementById('dashMeasurements').textContent = measuredCount;
+                if (sub) sub.textContent = 'Track body';
+            }
         }
 
         // Update food stats
@@ -8161,7 +8178,26 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
             document.getElementById('leftCalfInput').value = latest.leftCalf || '';
             document.getElementById('rightCalfInput').value = latest.rightCalf || '';
             document.getElementById('neckInput').value = latest.neck || '';
+            document.getElementById('narrowWaistInput').value = latest.narrowWaist || '';
         }
+
+        // Height rarely changes: prefill from the most recent entry that has it
+        const withHeight = Storage.getAllBodyMeasurements().find(m => m.height);
+        document.getElementById('heightInput').value = withHeight ? withHeight.height : '';
+
+        // Live US Navy body fat preview
+        const updateBodyFatPreview = () => {
+            const bf = Storage.navyBodyFat(
+                parseFloat(document.getElementById('waistInput').value),
+                parseFloat(document.getElementById('neckInput').value),
+                parseFloat(document.getElementById('heightInput').value)
+            );
+            document.getElementById('navyBodyFatPreview').textContent = bf !== null ? `~${bf}%` : '--';
+        };
+        ['waistInput', 'neckInput', 'heightInput'].forEach(id => {
+            document.getElementById(id).oninput = updateBodyFatPreview;
+        });
+        updateBodyFatPreview();
 
         // Set date to today by default
         const today = new Date().toISOString().split('T')[0];
@@ -8182,7 +8218,9 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
             rightThigh: document.getElementById('rightThighInput').value,
             leftCalf: document.getElementById('leftCalfInput').value,
             rightCalf: document.getElementById('rightCalfInput').value,
-            neck: document.getElementById('neckInput').value
+            neck: document.getElementById('neckInput').value,
+            narrowWaist: document.getElementById('narrowWaistInput').value,
+            height: document.getElementById('heightInput').value
         };
 
         // Check if at least one measurement is provided
@@ -8206,7 +8244,9 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
         }
 
         this.syncAfterChange();
-        alert('✅ Measurements saved successfully!');
+        const saved = Storage.getAllBodyMeasurements().find(m => new Date(m.date).toDateString() === date.toDateString());
+        const bfText = saved && saved.bodyFat !== null && saved.bodyFat !== undefined ? `\n\nBody fat (US Navy): ~${saved.bodyFat}%` : '';
+        alert('✅ Measurements saved successfully!' + bfText);
     }
 
     openNutritionGoalsModal() {
@@ -9009,13 +9049,14 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
         const colors = {
             chest: { border: '#ef4444', bg: 'rgba(239, 68, 68, 0.1)' },
             waist: { border: '#f59e0b', bg: 'rgba(245, 158, 11, 0.1)' },
+            narrowWaist: { border: '#eab308', bg: 'rgba(234, 179, 8, 0.1)' },
             hips: { border: '#10b981', bg: 'rgba(16, 185, 129, 0.1)' },
             shoulders: { border: '#3b82f6', bg: 'rgba(59, 130, 246, 0.1)' },
             leftArm: { border: '#8b5cf6', bg: 'rgba(139, 92, 246, 0.1)' },
             rightArm: { border: '#ec4899', bg: 'rgba(236, 72, 153, 0.1)' }
         };
 
-        const measurementsKeys = ['chest', 'waist', 'hips', 'shoulders', 'leftArm', 'rightArm'];
+        const measurementsKeys = ['chest', 'waist', 'narrowWaist', 'hips', 'shoulders', 'leftArm', 'rightArm'];
 
         measurementsKeys.forEach(key => {
             const data = filteredMeasurements.map(m => m[key] || null);
