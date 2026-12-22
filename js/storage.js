@@ -27,7 +27,43 @@ const Storage = {
         RECENT_FOODS: 'gym_tracker_recent_foods',
         FAVORITE_FOODS: 'gym_tracker_favorite_foods',
         CACHED_API_FOODS: 'gym_tracker_cached_api_foods',
-        CUSTOM_FOODS: 'gym_tracker_custom_foods'
+        CUSTOM_FOODS: 'gym_tracker_custom_foods',
+        SUPPLEMENT_LOG: 'gym_tracker_supplement_log'
+    },
+
+    // Daily supplement checklist. weekday (0 = Sunday) limits an item to one day a week.
+    SUPPLEMENTS: [
+        { id: 'fishoil',   name: 'Fish oil (2 caps, concentrated)', when: 'Breakfast' },
+        { id: 'multi',     name: "Men's multivitamin",              when: 'Breakfast' },
+        { id: 'b12',       name: 'Vitamin B12 (if multi < 25 mcg)', when: 'Breakfast' },
+        { id: 'vitd',      name: 'Vitamin D (weekly dose)',         when: 'Breakfast', weekday: 0 },
+        { id: 'whey',      name: 'Whey (1 scoop)',                  when: '4-5 pm' },
+        { id: 'creatine',  name: 'Creatine 5 g',                    when: '4-5 pm' },
+        { id: 'magnesium', name: 'Magnesium glycinate',             when: 'Bedtime' }
+    ],
+
+    localDateKey(date = new Date()) {
+        const d = new Date(date);
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    },
+
+    getSupplementsForDate(date = new Date()) {
+        const weekday = new Date(date).getDay();
+        return this.SUPPLEMENTS.filter(s => s.weekday === undefined || s.weekday === weekday);
+    },
+
+    getSupplementsTaken(date = new Date()) {
+        const log = this.get(this.KEYS.SUPPLEMENT_LOG) || {};
+        return log[this.localDateKey(date)] || [];
+    },
+
+    toggleSupplement(id, date = new Date()) {
+        const log = this.get(this.KEYS.SUPPLEMENT_LOG) || {};
+        const key = this.localDateKey(date);
+        const taken = new Set(log[key] || []);
+        taken.has(id) ? taken.delete(id) : taken.add(id);
+        log[key] = [...taken];
+        return this.set(this.KEYS.SUPPLEMENT_LOG, log);
     },
 
     // Get data from localStorage

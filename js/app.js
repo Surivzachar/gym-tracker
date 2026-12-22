@@ -6917,10 +6917,37 @@ Detailed guide: GOOGLEDRIVE_SETUP.md
     }
 
     // Dashboard Methods
+    renderSupplements() {
+        const container = document.getElementById('supplementsChecklist');
+        if (!container) return;
+        const date = this.workingDate ? new Date(this.workingDate) : new Date();
+        const items = Storage.getSupplementsForDate(date);
+        const taken = new Set(Storage.getSupplementsTaken(date));
+
+        container.innerHTML = items.map(s => `
+            <label style="display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0.25rem; border-bottom: 1px solid var(--border-color-light); cursor: pointer;">
+                <input type="checkbox" ${taken.has(s.id) ? 'checked' : ''} onchange="app.toggleSupplement('${s.id}')" style="width: 1.2rem; height: 1.2rem; flex-shrink: 0;">
+                <span style="flex: 1; ${taken.has(s.id) ? 'text-decoration: line-through; opacity: 0.6;' : ''}">${s.name}</span>
+                <span style="font-size: 0.8rem; color: var(--text-secondary); white-space: nowrap;">${s.when}</span>
+            </label>`).join('');
+
+        const done = items.filter(s => taken.has(s.id)).length;
+        document.getElementById('supplementsProgress').textContent =
+            done === items.length ? `✅ ${done}/${items.length}` : `${done}/${items.length}`;
+    }
+
+    toggleSupplement(id) {
+        const date = this.workingDate ? new Date(this.workingDate) : new Date();
+        Storage.toggleSupplement(id, date);
+        this.renderSupplements();
+    }
+
     renderDashboard() {
         // Use workingDate if set, otherwise use today
         const displayDate = this.workingDate || null;
         const actualDate = displayDate ? new Date(displayDate) : new Date();
+
+        this.renderSupplements();
 
         const metrics = Storage.getTodayMetrics(displayDate);
         const foodStats = Storage.getFoodStats(displayDate);
